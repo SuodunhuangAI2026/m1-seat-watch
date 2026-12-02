@@ -9,7 +9,7 @@
   "library_editions": [
     "10.0"
   ],
-  "current_edition": "（无编号）Overall Assessment@2026-07-03-85076",
+  "current_edition": "（无编号）Overall Assessment@2026-07-03-98891",
   "entries": [
     {
       "no": "（无编号）Overall Assessment",
@@ -24,7 +24,8 @@
     "（无编号）Overall Assessment@2026-07-03-94895",
     "（无编号）Overall Assessment@2026-07-03-99775",
     "（无编号）Overall Assessment@2026-07-03-80892",
-    "（无编号）Overall Assessment@2026-07-03-85076"
+    "（无编号）Overall Assessment@2026-07-03-85076",
+    "（无编号）Overall Assessment@2026-07-03-98891"
   ],
   "edition_meta": {
     "（无编号）Overall Assessment@2026-07-03-94895": {
@@ -42,6 +43,13 @@
     "（无编号）Overall Assessment@2026-07-03-85076": {
       "form": "pdf",
       "url": "https://ctms.ancap.com.au/publications/ancap-assessment-protocol-overall-rating-v7-0-1.pdf"
+    },
+    "（无编号）Overall Assessment@2026-07-03-98891": {
+      "published": null,
+      "form": "pdf",
+      "url": "https://ctms.ancap.com.au/publications/ancap-protocol-overall-assessment-v10-0.pdf",
+      "version": null,
+      "label": "ANCAP PROTOCOL - Overall Assessment v10.0"
     }
   }
 }

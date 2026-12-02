@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-25T08:34:46+08:00",
+  "checked_at": "2026-12-02T08:43:40+08:00",
   "checked": 72,
-  "fetched": 2,
+  "fetched": 5,
   "families": {
     "ADR-3-04": {
       "ok": false,
@@ -80,15 +80,18 @@
     "IIHS-Whiplash-Protocol": {
       "ok": true,
       "status": "unchanged_content",
-      "edition": "（无编号）Whiplash prevention evaluation test protocol Dec2025@2026-08-31-42692",
+      "edition": "（无编号）Whiplash prevention evaluation test protocol Dec2025@2026-08-31-14493",
       "form": "pdf",
       "chars": 107976,
       "versions": 1
     },
     "IIHS-Whiplash-Rating": {
-      "ok": false,
-      "status": "timeout",
-      "error": "超过 120s 未返回，已强杀子进程"
+      "ok": true,
+      "status": "unchanged_content",
+      "edition": "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-59988",
+      "form": "pdf",
+      "chars": 16912,
+      "versions": 2
     },
     "KNCAP-TP-CS-7": {
       "ok": false,
@@ -134,7 +137,7 @@
     "CMVSS-202": {
       "ok": true,
       "status": "changed",
-      "edition": "C.R.C._c._1038@2026-10-29",
+      "edition": "C.R.C._c._1038@2026-11-12",
       "form": "html",
       "chars": 455251,
       "versions": 1,
@@ -144,7 +147,7 @@
     "CMVSS-207": {
       "ok": true,
       "status": "unchanged",
-      "edition": "C.R.C._c._1038@2026-10-29",
+      "edition": "C.R.C._c._1038@2026-11-12",
       "versions": 1
     },
     "T-CAAMTB-284-2025": {
@@ -189,14 +192,24 @@
       "error": "同站点已失败，本次跳过：FetchError: 网络异常: The read operation timed out https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/vehicle-design-regulation"
     },
     "ANCAP-Overall": {
-      "ok": false,
-      "status": "timeout",
-      "error": "超过 45s 未返回，已强杀子进程"
+      "ok": true,
+      "status": "changed",
+      "edition": "（无编号）Overall Assessment@2026-07-03-98891",
+      "form": "pdf",
+      "chars": 15164,
+      "versions": 4,
+      "diff_total": 28,
+      "analyzed": true
     },
     "ANCAP-Rear-Impact": {
-      "ok": false,
-      "status": "site_down",
-      "error": "同站点已失败，本次跳过：超过 45s 未返回"
+      "ok": true,
+      "status": "changed",
+      "edition": "（无编号）Crash Protection - Rear Impact@2026-08-12-20732",
+      "form": "pdf",
+      "chars": 58808,
+      "versions": 5,
+      "diff_total": 148,
+      "analyzed": true
     },
     "ASEAN-AOP-3.0": {
       "ok": false,
@@ -286,13 +299,14 @@
     },
     "IIHS-LATCH-Protocol": {
       "ok": false,
-      "status": "site_down",
-      "error": "同站点已失败，本次跳过：超过 120s 未返回"
+      "status": "needs_manual",
+      "edition": "（无编号）LATCH protocol@2016-08-16-82977",
+      "error": "PDF 文本可读率 52%（多为 CJK 字体未映射），不做 OCR"
     },
     "IIHS-LATCH-Rating": {
       "ok": false,
-      "status": "site_down",
-      "error": "同站点已失败，本次跳过：超过 120s 未返回"
+      "status": "timeout",
+      "error": "超过 120s 未返回，已强杀子进程"
     },
     "JNCAP-2023-Procedures": {
       "ok": false,
@@ -358,25 +372,25 @@
     "CMVSS-201": {
       "ok": true,
       "status": "unchanged",
-      "edition": "C.R.C._c._1038@2026-10-29",
+      "edition": "C.R.C._c._1038@2026-11-12",
       "versions": 1
     },
     "CMVSS-208": {
       "ok": true,
       "status": "unchanged",
-      "edition": "C.R.C._c._1038@2026-10-29",
+      "edition": "C.R.C._c._1038@2026-11-12",
       "versions": 1
     },
     "CMVSS-210": {
       "ok": true,
       "status": "unchanged",
-      "edition": "C.R.C._c._1038@2026-10-29",
+      "edition": "C.R.C._c._1038@2026-11-12",
       "versions": 1
     },
     "CMVSS-302": {
       "ok": true,
       "status": "unchanged",
-      "edition": "C.R.C._c._1038@2026-10-29",
+      "edition": "C.R.C._c._1038@2026-11-12",
       "versions": 1
     },
     "UN-R118": {

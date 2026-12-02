@@ -7,7 +7,7 @@
   "category": "core",
   "org": "行业标准",
   "library_editions": [],
-  "current_edition": "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-48227",
+  "current_edition": "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-59988",
   "entries": [
     {
       "no": "（无编号）Whiplash prevention rating guidelines Dec2025",
@@ -19,10 +19,15 @@
     "match": "Whiplash prevention evaluation rating guidelines|Whiplash_prevention_rating_guidelines"
   },
   "editions": [
-    "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-48227"
+    "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-48227",
+    "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-59988"
   ],
   "edition_meta": {
     "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-48227": {
+      "form": "pdf",
+      "url": "https://www.iihs.org/media/bac2f0b0-2cf1-4930-8153-e08aff358e1e/beCZrA/Ratings/Protocols/current/Whiplash_prevention_rating_guidelines_Aug2026.pdf"
+    },
+    "（无编号）Whiplash prevention rating guidelines Dec2025@2026-08-31-59988": {
       "form": "pdf",
       "url": "https://www.iihs.org/media/bac2f0b0-2cf1-4930-8153-e08aff358e1e/beCZrA/Ratings/Protocols/current/Whiplash_prevention_rating_guidelines_Aug2026.pdf"
     }

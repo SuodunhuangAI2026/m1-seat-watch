@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-02-CMVSS-202",
+    "no": "CMVSS 202",
+    "title": "头枕（Head Restraints）",
+    "from": "C.R.C._c._1038@2026-10-29",
+    "to": "C.R.C._c._1038@2026-11-12",
+    "summary": "疑似与原判断不符：本次变动属于 CMVSS 202 头枕标准条款的修订；头枕是座椅总成的一部分，而且直接涉及座椅靠背、固定点以及载荷路径，因此落在座椅相关判定范围内。",
+    "date": "2026-12-02",
+    "type": "AMENDMENT"
+  },
+  {
+    "id": "2026-12-02-ANCAP-Rear-Impact",
+    "no": "（无编号）Crash Protection - Rear Impact",
+    "title": "Crash Protection - Rear Impact",
+    "from": "（无编号）Crash Protection - Rear Impact@2026-08-12-38135",
+    "to": "（无编号）Crash Protection - Rear Impact@2026-08-12-20732",
+    "summary": "差异文本删除了头枕最高/最低使用位置、中位高度试验位置确定方法（几何中点、10mm 搜索、锁止位置选择、恢复后倾）以及最前倾角位置定义等条款，同时新增了后碰保护相关的假人、碰撞伙伴、测量变量与摄像要求；头枕定位与试验位置选取规则被整体移除或改写。",
+    "date": "2026-12-02",
+    "type": "AMENDMENT"
+  },
+  {
+    "id": "2026-12-02-ANCAP-Overall",
+    "no": "（无编号）Overall Assessment",
+    "title": "Overall Assessment",
+    "from": "（无编号）Overall Assessment@2026-07-03-85076",
+    "to": "（无编号）Overall Assessment@2026-07-03-98891",
+    "summary": "这是 ANCAP 整体评级规程（v10.0, 2025-11）的框架性新增，主要引入四阶段评分体系、星级平衡门槛、软着陆过渡、补偿规则及 RED 车身区域星级上限等评级规则；差异文本中未出现针对座椅总成、固定点、头枕、ISOFIX、滑轨的具体试验项或限值改动，仅在 1.5 中笼统提及头枕属于碰撞保护被动系统。",
+    "date": "2026-12-02",
+    "type": "AMENDMENT"
+  },
+  {
     "id": "2026-11-25-CMVSS-202",
     "no": "CMVSS 202",
     "title": "头枕（Head Restraints）",
